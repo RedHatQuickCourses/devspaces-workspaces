@@ -1,5 +1,5 @@
 site:
-  title: Creating and Customizing Workspaces in Red Hat OpenShift DevSpaces
+  title: Creating and Customizing Workspaces in Red Hat OpenShift Dev Spaces
   start_page: devspaces-workspaces::index.adoc
 
 content:

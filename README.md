@@ -1,4 +1,4 @@
-# Creating and Customizing Workspaces in Red Hat OpenShift DevSpaces
+# Creating and Customizing Workspaces in Red Hat OpenShift Dev Spaces
 
 This course is the fourth in a series of 5 courses about Red Hat OpenShift Dev Spaces. This course covers how to create and customize **Workspaces** in Red Hat OpenShift Dev Spaces.
 

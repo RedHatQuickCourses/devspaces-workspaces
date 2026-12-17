@@ -18,20 +18,6 @@ In this hands-on lab, you will add a new launcher to the samples dashboard for a
 [source,json,subs=+quotes]
 ----
 [
-  cat > my-samples.json <<EOF
-[
-  {
-    "displayName": "<display_name>",
-    "description": "<description>",
-    "tags": <tags>,
-    "url": "<url>",
-    "icon": {
-      "base64data": "<base64data>",
-      "mediatype": "<mediatype>"
-    }
-  }
-]
-EOF
   {
     "id": "rust",
     "displayName": "Rust",
